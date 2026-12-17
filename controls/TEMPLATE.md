@@ -33,5 +33,5 @@ What can break, and how to check before enforcing.
 How to undo the change safely.
 
 ## Change history
-| Version | Date | Change |
-|---|---|---|
+| Version | Change |
+|---|---|

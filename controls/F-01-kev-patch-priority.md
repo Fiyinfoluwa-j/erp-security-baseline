@@ -46,6 +46,8 @@ Reverse the note in SNOTE where it allows; restore from backup for kernel change
 
 ## Change history
 
-| Version | Date | Change |
-|---|---|---|
-| 0.1 | [date of first commit] | First draft |
+Dates for each change are recorded in the repository's commit history.
+
+| Version | Change |
+|---|---|
+| 0.1 | First draft |

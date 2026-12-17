@@ -45,6 +45,8 @@ Add a narrow rule for a specific source address range, with an end date, while t
 
 ## Change history
 
-| Version | Date | Change |
-|---|---|---|
-| 0.1 | [date of first commit] | First draft |
+Dates for each change are recorded in the repository's commit history.
+
+| Version | Change |
+|---|---|
+| 0.1 | First draft |

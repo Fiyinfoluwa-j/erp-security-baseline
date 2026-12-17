@@ -2,7 +2,7 @@
 
 An open, testable security baseline for SAP ERP systems that organizations run themselves on Amazon Web Services (SAP S/4HANA and SAP Business One, version for SAP HANA), written for small and resource-constrained healthcare organizations.
 
-**Status: draft v0.1.** The controls in this repository are early drafts. None has been lab-tested yet. Do not apply them to a production system without testing them in your own environment first.
+**Status: draft v0.2.** The controls in this repository are early drafts. None has been lab-tested yet. Do not apply them to a production system without testing them in your own environment first.
 
 ## Why this exists
 
@@ -13,7 +13,7 @@ Federal guidance such as the NIST Cybersecurity Framework 2.0, the HIPAA Securit
 - Four layers: the AWS account and network; the SAP HANA database; SAP Business One (version for SAP HANA); and SAP S/4HANA. Both SAP products run on SAP HANA and can be hosted on AWS, so the AWS and HANA controls apply to both.
 - The SAP application, database and AWS account are treated as one environment, because access gained in one often opens a path to the others.
 - Out of scope for this edition: SAP Business ByDesign and other SAP-managed cloud services; the SAP NetWeaver Java stack; ERP products from other vendors; and clinical systems such as electronic health records.
-- Draft v0.1 covers the AWS layer and SAP S/4HANA. Controls for SAP HANA and SAP Business One will be added in the next drafts.
+- Draft v0.2 covers all four layers. Each control page names its platform.
 
 ## Structure
 

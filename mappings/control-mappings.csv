@@ -3,13 +3,21 @@ A-01,No SAP_ALL or SAP_NEW on everyday users,Roles and authorizations,SAP S/4HAN
 A-02,Secure the SAP standard users,Roles and authorizations,SAP S/4HANA (ABAP),1,PR.AA-01; PR.PS-01,§164.308(a)(5)(ii)(D); §164.312(a)(1),Unique credentials
 A-03,Restrict critical authorizations to named administrator roles,Roles and authorizations,SAP S/4HANA (ABAP),1,PR.AA-05,§164.308(a)(4)(ii)(B); §164.312(a)(1),Separate user and privileged accounts
 A-04,Lock leavers within one business day and review dormant accounts,Roles and authorizations,SAP and AWS,1,PR.AA-01; PR.AA-05,§164.308(a)(3)(ii)(C); §164.308(a)(4)(ii)(C),Revoke credentials for departing workforce
+A-05,SAP HANA: deactivate the SYSTEM user after setup,Roles and authorizations,SAP HANA,1,PR.AA-01; PR.AA-05,§164.312(a)(1); §164.312(a)(2)(i),Separate user and privileged accounts; Unique credentials
+A-06,SAP HANA: restrict critical system privileges,Roles and authorizations,SAP HANA,1,PR.AA-05,§164.308(a)(4)(ii)(B); §164.312(a)(1),Separate user and privileged accounts
+A-07,SAP HANA: set the password policy and lock after failed logons,Roles and authorizations,SAP HANA,2,PR.AA-01; PR.AA-03,§164.308(a)(5)(ii)(D); §164.312(d),Unique credentials
+A-08,SAP Business One: limit superusers and secure the default manager user,Roles and authorizations,SAP Business One,1,PR.AA-01; PR.AA-05,§164.308(a)(4)(ii)(B); §164.308(a)(5)(ii)(D); §164.312(a)(1),Separate user and privileged accounts; Unique credentials
 B-01,Keep vendor bank maintenance apart from invoicing and payment,Separation of duties,SAP S/4HANA (ABAP),1,PR.AA-05,§164.308(a)(4)(ii)(B),Separate user and privileged accounts
+B-02,SAP Business One: keep vendor bank changes apart from payments,Separation of duties,SAP Business One,1,PR.AA-05,§164.308(a)(4)(ii)(B),Separate user and privileged accounts
 C-01,"Emergency access through time-limited, logged IDs",Privileged and emergency access,SAP S/4HANA (ABAP),1,PR.AA-05; DE.CM-03,§164.312(a)(2)(ii); §164.312(b),Separate user and privileged accounts
 C-02,AWS: protect the root user and require MFA,Privileged and emergency access,AWS,1,PR.AA-01; PR.AA-03; PR.AA-05,§164.312(d); §164.312(a)(1),Multifactor authentication; Separate user and privileged accounts
 D-01,Control who can register with and start programs through the RFC gateway,Interfaces and exposure,SAP S/4HANA (ABAP),1,PR.PS-01; PR.IR-01,§164.312(e)(1); §164.312(a)(1),Network segmentation
 D-02,Turn off SAP web services that are not in use,Interfaces and exposure,SAP S/4HANA (ABAP),1,PR.PS-01; PR.PS-02; PR.IR-01,§164.308(a)(1)(ii)(B); §164.312(e)(1),Mitigate known vulnerabilities; Configuration management
 D-03,AWS: never open SAP ports to the internet,Interfaces and exposure,AWS,1,PR.IR-01; PR.PS-01,§164.312(e)(1),Network segmentation
+D-04,SAP Business One and HANA: keep server services off the internet and require TLS,Interfaces and exposure,"SAP Business One, SAP HANA, AWS",1,PR.IR-01; PR.DS-02; PR.PS-01,§164.312(e)(1); §164.312(e)(2)(ii),Network segmentation; Strong encryption
 E-01,Turn on the SAP Security Audit Log and keep a copy off the system,Logging and monitoring,SAP S/4HANA (ABAP),1,PR.PS-04; DE.CM-03,§164.312(b); §164.308(a)(1)(ii)(D),Centralized log collection; Detect and respond to relevant threats
 E-02,"AWS: multi-region CloudTrail in a protected bucket, with GuardDuty",Logging and monitoring,AWS,1,PR.PS-04; DE.CM-09,§164.312(b); §164.308(a)(1)(ii)(D),Centralized log collection
+E-03,SAP HANA: turn on auditing for security-relevant actions,Logging and monitoring,SAP HANA,1,PR.PS-04; DE.CM-03,§164.312(b); §164.308(a)(1)(ii)(D),Centralized log collection; Detect and respond to relevant threats
 F-01,Patch SAP flaws on CISA's exploited list first,Patch priorities,"SAP S/4HANA, SAP Business One, SAP HANA",1,ID.RA-01; PR.PS-02,§164.308(a)(1)(ii)(B),Mitigate known vulnerabilities
 G-01,AWS: encrypt SAP data and protect backups from deletion,AWS account and data protection,AWS,2,PR.DS-01; PR.DS-11; PR.PS-01,§164.312(a)(2)(iv); §164.308(a)(7)(ii)(A),Strong encryption; Configuration management
+G-02,"SAP HANA: encrypt data, logs and backups, and back up the keys",AWS account and data protection,SAP HANA,2,PR.DS-01; PR.DS-11,§164.312(a)(2)(iv); §164.308(a)(7)(ii)(A),Strong encryption

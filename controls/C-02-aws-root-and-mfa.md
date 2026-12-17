@@ -46,6 +46,8 @@ Re-enable a removed IAM user key for a fixed period while the script is moved to
 
 ## Change history
 
-| Version | Date | Change |
-|---|---|---|
-| 0.1 | [date of first commit] | First draft |
+Dates for each change are recorded in the repository's commit history.
+
+| Version | Change |
+|---|---|
+| 0.1 | First draft |

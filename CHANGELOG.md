@@ -1,6 +1,11 @@
 # Changelog
 
-## v0.1 (draft), [date of first commit]
+## v0.2 (draft)
+
+- Added eight draft controls for SAP HANA and SAP Business One: A-05, A-06, A-07, A-08, B-02, D-04, E-03 and G-02.
+- Removed SAP NetWeaver Java items, which are outside this edition's scope.
+
+## v0.1 (draft)
 
 - First draft of 14 controls across the seven control areas (A-01 to A-04, B-01, C-01, C-02, D-01 to D-03, E-01, E-02, F-01, G-01).
 - Control template, mappings file and test method.
