@@ -2,7 +2,7 @@
 
 An open, testable security baseline for SAP ERP systems that organizations run themselves on Amazon Web Services (SAP S/4HANA and SAP Business One, version for SAP HANA), written for small and resource-constrained healthcare organizations.
 
-**Status: draft v0.2.** The controls in this repository are early drafts. None has been lab-tested yet. Do not apply them to a production system without testing them in your own environment first.
+**Status: draft v0.3.** The controls in this repository are early drafts. Lab 01 (labs/LAB-01.md) has been tested end to end; the controls themselves are still drafts.. Do not apply them to a production system without testing them in your own environment first.
 
 ## Why this exists
 
