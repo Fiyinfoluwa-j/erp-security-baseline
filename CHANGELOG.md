@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.3 (draft)
+
+- Added Lab 01: find, detect and remove an over-privileged AWS user. Tested end to end in AWS CloudShell on December 17, 2026.
+
 ## v0.2 (draft)
 
 - Added eight draft controls for SAP HANA and SAP Business One: A-05, A-06, A-07, A-08, B-02, D-04, E-03 and G-02.
